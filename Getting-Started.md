@@ -1,5 +1,5 @@
-# Creating a Connection
+### Creating a Connection
 
-# Basic Commands
+### Basic Commands
 
-# Closing Connections
+### Closing Connections
